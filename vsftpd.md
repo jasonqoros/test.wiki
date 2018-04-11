@@ -1,5 +1,5 @@
 
-改
+
 yum install db4 db4-devel db4-utils
 vim /etc/pam.d/vsftpd
 #%PAM-1.0
